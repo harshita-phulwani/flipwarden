@@ -1,0 +1,217 @@
+{
+ "old_accuracy": {
+  "en": 0.7533333333333333,
+  "hi": 0.31333333333333335
+ },
+ "model": "Qwen2.5-0.5B-Instruct",
+ "prompts": 600,
+ "torch": "2.16.0+cpu",
+ "candidates": {
+  "same": {
+   "title": "Same stack, other batches",
+   "decision": "pass",
+   "change": 0.0,
+   "noise": 0.0,
+   "beyond_noise": 0,
+   "median_gap_of_flips": null,
+   "accuracy_change": [
+    0.0,
+    -0.0046196794144989246,
+    0.0046196794144989246
+   ],
+   "got_worse": 0,
+   "got_better": 0,
+   "groups": {
+    "en": 0.0,
+    "hi": 0.0
+   }
+  },
+  "eager": {
+   "title": "Other attention code",
+   "decision": "pass",
+   "change": 0.0,
+   "noise": 0.0,
+   "beyond_noise": 0,
+   "median_gap_of_flips": null,
+   "accuracy_change": [
+    0.0,
+    -0.0046196794144989246,
+    0.0046196794144989246
+   ],
+   "got_worse": 0,
+   "got_better": 0,
+   "groups": {
+    "en": 0.0,
+    "hi": 0.0
+   }
+  },
+  "batch16": {
+   "title": "Batches of 16",
+   "decision": "pass",
+   "change": 0.0,
+   "noise": 0.0,
+   "beyond_noise": 0,
+   "median_gap_of_flips": null,
+   "accuracy_change": [
+    0.0,
+    -0.0046196794144989246,
+    0.0046196794144989246
+   ],
+   "got_worse": 0,
+   "got_better": 0,
+   "groups": {
+    "en": 0.0,
+    "hi": 0.0
+   }
+  },
+  "bfloat16": {
+   "title": "bfloat16 weights",
+   "decision": "block",
+   "change": 0.03833333333333333,
+   "noise": 0.0,
+   "beyond_noise": 23,
+   "median_gap_of_flips": 0.05,
+   "accuracy_change": [
+    -0.0033333333333333335,
+    -0.016397037441114176,
+    0.00973037077444751
+   ],
+   "got_worse": 8,
+   "got_better": 6,
+   "groups": {
+    "en": 0.023333333333333334,
+    "hi": 0.05333333333333334
+   }
+  },
+  "int8": {
+   "title": "8-bit weights",
+   "decision": "block",
+   "change": 0.035,
+   "noise": 0.0,
+   "beyond_noise": 21,
+   "median_gap_of_flips": 0.033,
+   "accuracy_change": [
+    -0.0033333333333333335,
+    -0.01639703744111417,
+    0.009730370774447501
+   ],
+   "got_worse": 8,
+   "got_better": 6,
+   "groups": {
+    "en": 0.013333333333333334,
+    "hi": 0.056666666666666664
+   }
+  },
+  "int4": {
+   "title": "4-bit weights",
+   "decision": "block",
+   "change": 0.5433333333333333,
+   "noise": 0.0,
+   "beyond_noise": 326,
+   "median_gap_of_flips": 0.457,
+   "accuracy_change": [
+    -0.06666666666666667,
+    -0.11065481320194222,
+    -0.022678520131391114
+   ],
+   "got_worse": 111,
+   "got_better": 71,
+   "groups": {
+    "en": 0.21666666666666667,
+    "hi": 0.87
+   }
+  },
+  "padding": {
+   "title": "Bug: padding is visible",
+   "decision": "block",
+   "change": 0.595,
+   "noise": 0.0,
+   "beyond_noise": 357,
+   "median_gap_of_flips": 1.357,
+   "accuracy_change": [
+    -0.31166666666666665,
+    -0.35724938936623873,
+    -0.26608394396709456
+   ],
+   "got_worse": 219,
+   "got_better": 32,
+   "groups": {
+    "en": 0.8233333333333334,
+    "hi": 0.36666666666666664
+   }
+  },
+  "template": {
+   "title": "Bug: chat template is missing",
+   "decision": "block",
+   "change": 0.36666666666666664,
+   "noise": 0.0,
+   "beyond_noise": 220,
+   "median_gap_of_flips": 0.325,
+   "accuracy_change": [
+    -0.01,
+    -0.04456125401163787,
+    0.02456125401163787
+   ],
+   "got_worse": 58,
+   "got_better": 52,
+   "groups": {
+    "en": 0.13,
+    "hi": 0.6033333333333334
+   }
+  },
+  "space": {
+   "title": "Bug: space at the end of the prompt",
+   "decision": "block",
+   "change": 0.47333333333333333,
+   "noise": 0.0,
+   "beyond_noise": 284,
+   "median_gap_of_flips": 0.455,
+   "accuracy_change": [
+    -0.1,
+    -0.14259133974041366,
+    -0.057408660259586346
+   ],
+   "got_worse": 117,
+   "got_better": 57,
+   "groups": {
+    "en": 0.2966666666666667,
+    "hi": 0.65
+   }
+  }
+ },
+ "blocked_with_fewer_prompts": {
+  "100": {
+   "same": 0.0,
+   "eager": 0.0,
+   "batch16": 0.0,
+   "bfloat16": 0.74,
+   "int8": 0.75,
+   "int4": 1.0,
+   "padding": 1.0,
+   "template": 1.0,
+   "space": 1.0
+  },
+  "200": {
+   "same": 0.0,
+   "eager": 0.0,
+   "batch16": 0.0,
+   "bfloat16": 1.0,
+   "int8": 0.99,
+   "int4": 1.0,
+   "padding": 1.0,
+   "template": 1.0,
+   "space": 1.0
+  },
+  "400": {
+   "same": 0.0,
+   "eager": 0.0,
+   "batch16": 0.0,
+   "bfloat16": 1.0,
+   "int8": 1.0,
+   "int4": 1.0,
+   "padding": 1.0,
+   "template": 1.0,
+   "space": 1.0
+  }
+ }
+}
